@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "name": "Product Management",
+        "image": "dev-team.jpg",
+        "price": 200000,
+        "inStock": true,
+        "category": "branding"
+    },
+    {
+        "id": 2,
+        "name": "Motion Graphics",
+        "image": "MEDIA POST.jpg",
+        "price": 25000,
+        "inStock": true,
+        "category": "motion"
+    },
+        {
+        "id": 3,
+        "name": "Flyer Design",
+        "image": "Happy new week.jpg",
+        "price": 1000000,
+        "inStock": true,
+        "category": "flyer"
+    },
+    {
+        "id": 4,
+        "name": "Brand Design",
+        "image": "Creative Food Menu Poster Design Using Photoshop.jpg",
+        "price": 50000,
+        "inStock": false,
+        "category": "branding"
+    },
+    {
+        "id": 5,
+        "name": "Graphic Design",
+        "image": "Creative Food Menu Poster Design Using Photoshop.jpg",
+        "price": 50000,
+        "inStock": true,
+        "category": "flyer"
+    },
+    {
+        "id": 6,
+        "name": "Product Management",
+        "image": "dev-team.jpg",
+        "price": 200000,
+        "inStock": true,
+        "category": "branding"
+    },
+    {
+        "id": 7,
+        "name": "Motion Graphics",
+        "image": "MEDIA POST.jpg",
+        "price": 25000,
+        "inStock": true,
+        "category": "motion"
+    },
+    {
+        "id": 8,
+        "name": "Flyer Design",
+        "image": "Happy new week.jpg",
+        "price": 1000000,
+        "inStock": true,
+        "category": "flyer"
+    },
+    {
+        "id": 9,
+        "name": "Brand Design",
+        "image": "Creative Food Menu Poster Design Using Photoshop.jpg",
+        "price": 50000,
+        "inStock": false,
+        "category": "branding"
+    },
+    {
+        "id": 10,
+        "name": "Graphic Design",
+        "image": "Creative Food Menu Poster Design Using Photoshop.jpg",
+        "price": 50000,
+        "inStock": true,
+        "category": "flyer"
+    }
+]

@@ -1,11 +1,11 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
-body{
+body {
     min-height: 100vh;
     display: flex;
     align-items: center;
@@ -13,7 +13,9 @@ body{
     background-color: #fff;
 }
 
-.box, .box1, .box2{
+.box,
+.box1,
+.box2 {
     display: none;
     width: 40%;
     height: 250px;
@@ -24,7 +26,9 @@ body{
     box-shadow: 0px 20 50px rgba(0, 0, 0, 1);
 }
 
-.box-img, .box-img1, .box-img2{
+.box-img,
+.box-img1,
+.box-img2 {
     width: 100px;
     height: 100px;
     position: relative;
@@ -34,25 +38,29 @@ body{
     bottom: 5rem;
 }
 
-p{
+p {
     margin-bottom: 1rem;
 }
 
-span{
+span {
     font-size: 1.2rem;
     font-weight: bold;
 }
 
-@media (max-width: 420px){
-    p{
+@media (max-width: 420px) {
+    p {
         font-size: 14px;
     }
 
-    .box, .box1, .box2{
+    .box,
+    .box1,
+    .box2 {
         width: 95%;
     }
 
-    .box-img, .box-img1, .box-img2{
+    .box-img,
+    .box-img1,
+    .box-img2 {
         width: 70px;
         height: 70px;
         left: 8rem;
@@ -62,16 +70,20 @@ span{
 }
 
 
-@media (min-width: 420px){
-    p{
+@media (min-width: 420px) {
+    p {
         font-size: 14px;
     }
 
-    .box, .box1, .box2{
+    .box,
+    .box1,
+    .box2 {
         width: 95%;
     }
 
-    .box-img, .box-img1, .box-img2{
+    .box-img,
+    .box-img1,
+    .box-img2 {
         width: 80px;
         height: 80px;
         left: 8rem;
@@ -82,16 +94,20 @@ span{
 
 
 
-@media (min-width: 768px){
-    p{
+@media (min-width: 768px) {
+    p {
         font-size: 14px;
     }
 
-    .box, .box1, .box2{
+    .box,
+    .box1,
+    .box2 {
         width: 80%;
     }
 
-    .box-img, .box-img1, .box-img2{
+    .box-img,
+    .box-img1,
+    .box-img2 {
         width: 70px;
         height: 70px;
         left: 10rem;
@@ -100,12 +116,14 @@ span{
 
 }
 
-@media (min-width: 1024px){
-    p{
+@media (min-width: 1024px) {
+    p {
         font-size: 16px;
     }
-     
-    .box, .box1, .box2{
+
+    .box,
+    .box1,
+    .box2 {
         width: 50%;
     }
 

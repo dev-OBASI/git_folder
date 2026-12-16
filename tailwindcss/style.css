@@ -24,7 +24,7 @@ nav{
         color: #fff;
         background: linear-gradient(90deg, transparent, rgba(255,255,255,.1), transparent);
         position: sticky;
-        z-index: 1000;
+        z-index: 1;
         top: 0;
 }
 
@@ -101,7 +101,7 @@ button a:hover::after {
   width: 100%;
 }
 
-.herosection{
+herosection{
         min-height: 60vh;
         display: flex;
         justify-content: space-around;
@@ -155,7 +155,7 @@ button a:hover::after {
 .herotext p{
         font-size: 20px;
         color: #8EB69B;
-}
+} */
 
 .buttons{
         display: flex;
